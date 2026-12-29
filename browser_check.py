@@ -49,9 +49,10 @@ def check(page, mobile):
     assert "Equivalent fractions" in download(page,"Download results")
     click(page,"Teacher")
     expect(page.get_by_text("Classroom plan",exact=True)).to_be_visible()
-    assert "openstax.org" in download(page,"Download plan")
+    expect(page.get_by_text("Download plan", exact=True)).to_be_visible()
     page.locator('[data-testid="stMain"]').evaluate("el => el.scrollTop = 0")
     snapshot(page,"teacher")
+    assert "openstax.org" in download(page,"Download plan")
     click(page,"Lesson")
     expect(page.get_by_text("Start practice",exact=True)).to_be_visible()
     page.locator('[data-testid="stSelectbox"]').last.locator('[data-baseweb="select"]').click()
@@ -64,7 +65,7 @@ if __name__ == "__main__":
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
         try:
-            for size, mobile in [((1380,1030),False), ((390,844),True)]:
+            for size, mobile in [((1380,1140),False), ((390,844),True)]:
                 page = browser.new_page(viewport=dict(width=size[0],height=size[1]), reduced_motion="reduce")
                 page.set_default_timeout(22000)
                 try:
