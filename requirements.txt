@@ -1,0 +1,6 @@
+streamlit==1.56.0
+numpy==2.3.5
+pandas==2.3.3
+plotly==6.5.0
+onnxruntime==1.23.2
+sentencepiece==0.2.1
