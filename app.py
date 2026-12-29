@@ -107,31 +107,48 @@ def lesson_view(topic, grade, level, card):
                 st.caption("OpenStax · CC BY-NC-SA 4.0 · " + tr("Adapted excerpts", "అనుసరణలు"))
 
 
+def remember_pick(index, widget_key):
+    """Keep choice positions so translated labels can change without losing work."""
+    attempt = state.attempt
+    options = attempt["items"][index]["options"]
+    value = state[widget_key]
+    attempt["choices"][index] = options.index(value) if value is not None else None
+
+
 def practice_view(topic, grade, level, card):
     identity = (topic, grade, lang)
-    if state.get("attempt", {}).get("identity") != identity:
+    previous = state.get("attempt")
+    if previous is None or "seed" not in previous or previous["identity"][:2] != identity[:2]:
         uid = uuid4().hex
         state.attempt = dict(identity=identity, id=uid, level=level,
-                             items=engine.quiz(topic, level, lang, int(uid[:12], 16)))
+                             seed=int(uid[:12], 16), choices=[None] * 3)
     a = state.attempt
+    if "items" not in a or a["identity"] != identity:
+        # A language change replays the same seeded items at the round's original
+        # level, including after scoring has advanced the next recommendation.
+        a["identity"] = identity
+        a["items"] = engine.quiz(topic, a["level"], lang, a["seed"])
     if "score" not in a:
         st.subheader(tr("Check your understanding", "మీ అవగాహనను పరీక్షించుకోండి"))
-        with st.form("quiz_" + a["id"]):
-            picks = [st.radio(f'{i+1}. {q["question"]}', q["options"], index=None,
-                              key=f'{a["id"]}_{i}') for i, q in enumerate(a["items"])]
-            submitted = st.form_submit_button(tr("Check answers", "జవాబులు చూడండి"), type="primary")
-        if submitted and None in picks:
+        with st.container(border=True):
+            for i, q in enumerate(a["items"]):
+                key = f'{a["id"]}_{lang}_{i}'
+                st.radio(f'{i+1}. {q["question"]}', q["options"], index=a["choices"][i],
+                         key=key, on_change=remember_pick, args=(i, key))
+            submitted = st.button(tr("Check answers", "జవాబులు చూడండి"), type="primary")
+        if submitted and None in a["choices"]:
             st.warning(tr("Choose an answer for each question first.", "ముందుగా అన్ని ప్రశ్నలకు జవాబు ఎంచుకోండి."))
         elif submitted:
-            correct = sum(pick == q["options"][q["answer"]] for pick, q in zip(picks, a["items"]))
+            correct = sum(choice == q["answer"] for choice, q in zip(a["choices"], a["items"]))
             nxt = engine.record(db, topic, grade, a["level"], correct, 3, a["id"])
-            a.update(score=correct, picks=picks, next_level=nxt)
+            a.update(score=correct, next_level=nxt)
             st.rerun()
     else:
         stats([(tr("Your score", "సరైన జవాబులు"), f'{a["score"]} / 3'),
                (tr("Round level", "ప్రస్తుత స్థాయి"), a["level"]),
                (tr("Next level", "తదుపరి స్థాయి"), a["next_level"])])
-        for i, (pick, q) in enumerate(zip(a["picks"], a["items"]), 1):
+        for i, (choice, q) in enumerate(zip(a["choices"], a["items"]), 1):
+            pick = q["options"][choice]
             answer = q["options"][q["answer"]]
             st.markdown(f'**{i}. {q["question"]}**')
             if pick == answer:
@@ -188,8 +205,9 @@ def teacher_view(topic, grade, level):
     st.subheader(tr("Classroom plan", "పాఠ ప్రణాళిక"))
     a, b = st.columns(2)
     minutes = a.select_slider(tr("Class length in minutes", "తరగతి సమయం (నిమిషాలు)"),
-                              options=[15,20,25,30,35,40,45,50,55,60], value=30)
-    target = b.selectbox(tr("Teaching level", "బోధన స్థాయి"), [1,2,3], index=level-1)
+                              options=[15,20,25,30,35,40,45,50,55,60], value=30, key="plan_minutes")
+    target = b.selectbox(tr("Teaching level", "బోధన స్థాయి"), [1,2,3], index=level-1,
+                         key=f"plan_level_{topic}_{grade}")
     plan = engine.plan(topic, grade, lang, target, minutes)
     st.html(block(tr("Learning objective", "అభ్యసన లక్ష్యం"), plan["objective"], lang, True))
     headings = [f'{s["minutes"]} {tr("min","నిమి")} · {s["title"]}' for s in plan["steps"]]
@@ -215,10 +233,21 @@ def main():
     base = {i["id"]:i for i in engine.catalog()}
     subjects = list(dict.fromkeys(i["subject"] for i in base.values()))
     a,b,c,d = st.columns([1.25,1.8,.78,1])
-    subject = a.selectbox(tr("Subject","విషయం"), subjects, key="subject",
-        format_func=lambda s:next(available[k]["subject"] for k in base if base[k]["subject"]==s))
-    topic = b.selectbox(tr("Topic","అంశం"), [k for k in base if base[k]["subject"]==subject],
-                        key="topic_"+subject, format_func=lambda k:available[k]["topic"])
+    # Rebuild translated dropdowns while retaining the IDs separately. Streamlit
+    # can otherwise keep the previous language's selected display string.
+    subject = a.selectbox(
+        tr("Subject", "విషయం"), subjects, key=f"subject_{lang}",
+        index=subjects.index(state.get("selected_subject", subjects[0])),
+        format_func=lambda s: next(available[k]["subject"] for k in base if base[k]["subject"] == s),
+    )
+    state.selected_subject = subject
+    topics = [k for k in base if base[k]["subject"] == subject]
+    chosen = state.get("selected_topics", {})
+    topic = b.selectbox(
+        tr("Topic", "అంశం"), topics, key=f"topic_{subject}_{lang}",
+        index=topics.index(chosen.get(subject, topics[0])), format_func=lambda k: available[k]["topic"],
+    )
+    state.selected_topics = {**chosen, subject: topic}
     grade = c.selectbox(tr("Grade","తరగతి"), [6,7,8], key="grade")
     d.selectbox("Language / భాష", ["en","te"], format_func={"en":"English","te":"తెలుగు"}.get, key="language")
     level = engine.level_for(db, topic, grade)

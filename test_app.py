@@ -65,8 +65,8 @@ class StudioTests(unittest.TestCase):
         app = self.app
         self.assertIn("Equivalent fractions", html(app))
         self.assertIn("https://openstax.org/books/", captions(app))
-        app.selectbox(key="subject").select("Science").run()
-        app.selectbox(key="topic_Science").select("matter").run()
+        app.selectbox(key="subject_en").select("Science").run()
+        app.selectbox(key="topic_Science_en").select("matter").run()
         app.selectbox(key="grade").select(8).run()
         app.selectbox(key="language").select("te").run()
         app.button_group(key="focus").select("example").run()
@@ -145,7 +145,7 @@ class StudioTests(unittest.TestCase):
         app = self.app
         self.view("quiz")
         self.answer(2)
-        app.selectbox(key="topic_Mathematics").select("ratios").run()
+        app.selectbox(key="topic_Mathematics_en").select("ratios").run()
         self.answer(3)
         self.view("progress")
         self.assertEqual(len(app.dataframe[0].value), 2)
@@ -161,6 +161,65 @@ class StudioTests(unittest.TestCase):
         self.assertFalse(app.dataframe)
         self.assertEqual(engine.history(app.session_state["db"]), [])
         self.assertNotIn("attempt", app.session_state)
+
+    def test_translated_topic_labels_and_per_subject_selection(self):
+        app = self.app
+        app.selectbox(key="topic_Mathematics_en").select("ratios").run()
+        app.selectbox(key="language").select("te").run()
+        self.assertEqual(app.selectbox(key="subject_te").options, ["గణితం", "సామాన్య శాస్త్రం"])
+        self.assertEqual(app.selectbox(key="topic_Mathematics_te").value, "ratios")
+        self.assertIn("నిష్పత్తులు", app.selectbox(key="topic_Mathematics_te").options)
+        app.selectbox(key="subject_te").select("Science").run()
+        app.selectbox(key="topic_Science_te").select("matter").run()
+        app.selectbox(key="language").select("en").run()
+        self.check()
+        self.assertEqual(app.selectbox(key="subject_en").value, "Science")
+        self.assertEqual(app.selectbox(key="topic_Science_en").value, "matter")
+        app.selectbox(key="subject_en").select("Mathematics").run()
+        self.assertEqual(app.selectbox(key="topic_Mathematics_en").value, "ratios")
+
+    def test_partial_and_scored_round_survive_language_switch(self):
+        app = self.app
+        app.selectbox(key="grade").select(7).run()
+        self.view("quiz")
+        old = app.session_state["attempt"]
+        uid, seed = old["id"], old["seed"]
+        expected = engine.quiz("fractions", 2, "te", seed)
+        first = old["items"][0]
+        app.radio[0].set_value(first["options"][first["answer"]]).run()
+        app.selectbox(key="language").select("te").run()
+        self.check()
+        self.assertEqual(app.session_state["attempt"]["id"], uid)
+        self.assertEqual(app.session_state["attempt"]["items"], expected)
+        self.assertEqual(app.radio[0].value, expected[0]["options"][expected[0]["answer"]])
+        for q, radio in zip(expected[1:], app.radio[1:]):
+            radio.set_value(q["options"][q["answer"]]).run()
+        self.click("జవాబులు చూడండి")
+        self.assertEqual(len(app.success), 3)
+        app.selectbox(key="language").select("en").run()
+        self.check()
+        self.assertEqual(len(app.success), 3)
+        self.assertEqual(len(engine.history(app.session_state["db"])), 1)
+        self.assertEqual(app.session_state["attempt"]["level"], 2)
+        self.assertEqual(app.session_state["attempt"]["next_level"], 3)
+        self.assertEqual(app.session_state["attempt"]["items"], engine.quiz("fractions", 2, "en", seed))
+        self.click("New round")
+        self.assertEqual(app.session_state["attempt"]["level"], 3)
+        self.assertTrue(all(r.value is None for r in app.radio))
+
+    def test_teacher_language_keeps_timing_and_chosen_level(self):
+        app = self.app
+        app.selectbox(key="grade").select(8).run()
+        self.view("plan")
+        app.select_slider[0].set_value(55).run()
+        app.selectbox[-1].select(1).run()
+        app.selectbox(key="language").select("te").run()
+        self.check()
+        self.assertEqual(app.select_slider[0].value, 55)
+        self.assertEqual(app.selectbox[-1].value, 1)
+        app.selectbox(key="grade").select(7).run()
+        self.assertEqual(app.selectbox[-1].value, 2)
+        self.assertEqual(app.select_slider[0].value, 55)
 
     def test_teacher_plan_time_objective_exit_ticket_and_telugu(self):
         app = self.app

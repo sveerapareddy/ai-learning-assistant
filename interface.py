@@ -1,5 +1,6 @@
 """Presentation only. The illustrations use static SVG geometry and escaped labels."""
 
+from base64 import b64encode
 from html import escape
 import streamlit as st
 
@@ -16,13 +17,13 @@ STYLE = """
 [data-testid="stHeading"] h3{font-size:1.13rem;padding-top:.2rem}
 [data-testid="stMarkdownContainer"] a{color:#42319c}
 .lv-brand{display:flex;gap:11px;align-items:center;color:#1e2743;font-weight:750;font-size:22px;letter-spacing:-.8px}
-.lv-brand svg{width:34px;flex-shrink:0}
+.lv-brand img{display:block;width:34px;height:34px;flex-shrink:0}
 .lv-brand span{font-size:14px;color:#596278;font-weight:450;letter-spacing:0;border-left:1px solid #ced0de;padding-left:14px;margin-left:4px}
 .lv-hero{border-radius:19px;display:grid;grid-template-columns:1.52fr 1fr;gap:22px;align-items:center;padding:28px 34px;background:#352c87;color:white}
 .lv-hero h1{color:white;font:600 clamp(1.85rem,3.4vw,2.85rem)/1.15 Georgia,serif;letter-spacing:-.8px;margin:8px 0 10px;padding:0}
 .lv-hero p{max-width:555px;font-size:16px;line-height:1.55;color:#f1efff;margin:0}
 .lv-kicker{font:650 12px/1.55 sans-serif;letter-spacing:1.55px;text-transform:uppercase;color:#ffe291}
-.lv-hero svg{width:100%;display:block;max-height:141px}
+.lv-hero img{width:100%;min-width:0;height:auto;display:block;max-height:141px;object-fit:contain}
 .lv-step{padding:17px 10px 17px 0;border-bottom:1px solid #dedfe6}
 .lv-step:first-child{padding-top:6px}
 .lv-step:last-child{border:none}
@@ -38,7 +39,7 @@ STYLE = """
 @media(max-width:720px){
 [data-testid="stMainBlockContainer"]{padding:3.6rem 1rem 1.6rem}
 .lv-hero{padding:21px;grid-template-columns:1fr;gap:14px}
-.lv-hero svg{max-height:109px}
+.lv-hero img{max-height:109px}
 .lv-brand span{display:none}
 .lv-step{padding:13px 0}
 .lv-hero h1{font-size:1.9rem}
@@ -47,14 +48,23 @@ STYLE = """
 </style>"""
 
 
+def _svg_image(shapes, width, height, alt=""):
+    """Encode only the static artwork below. Keep labels outside the SVG."""
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+           f'viewBox="0 0 {width} {height}">{shapes}</svg>')
+    data = b64encode(svg.encode("utf-8")).decode("ascii")
+    return (f'<img width="{width}" height="{height}" alt="{escape(alt)}" '
+            f'src="data:image/svg+xml;base64,{data}">')
+
+
 def brand():
     st.html(STYLE)
-    st.html("""<div class="lv-brand">
-    <svg viewBox="0 0 40 40" aria-hidden="true">
+    mark = _svg_image("""
         <path d="M1 9Q10 9 18 15V37Q10 31 1 31Z" fill="#5142BC"/>
         <path d="M39 9Q30 9 22 15V37Q30 31 39 31Z" fill="#08796B"/>
         <circle cx="20" cy="6" r="5" fill="#EB992E"/>
-    </svg>Lesson Studio<span>English &nbsp; / &nbsp; తెలుగు</span></div>""")
+    """, 40, 40)
+    st.html(f'<div class="lv-brand">{mark}Lesson Studio<span>English &nbsp; / &nbsp; తెలుగు</span></div>')
 
 
 def drawing(topic):
@@ -99,10 +109,21 @@ def drawing(topic):
             + circle(314,56,3,"#352c87"))
 
 
+_ALT = {
+    "fractions": ("Equal lengths shaded as 1/2 and 2/4.", "సమాన పొడవులకు 1/2, 2/4 భాగాలుగా రంగు వేశారు."),
+    "ratios": ("Three green dots to five yellow dots.", "మూడు ఆకుపచ్చ చుక్కలకు ఐదు పసుపు చుక్కలు."),
+    "percentages": ("72 of 100 squares are green.", "100 గళ్లలో 72 ఆకుపచ్చ రంగులో ఉన్నాయి."),
+    "photosynthesis": ("Sunlight reaches a green leaf.", "పచ్చని ఆకుపై సూర్యకాంతి పడుతోంది."),
+    "matter": ("Particles in a solid, liquid and gas.", "ఘన, ద్రవ, వాయు స్థితుల్లో కణాలు."),
+    "food_chains": ("Energy passes from leaf to caterpillar to bird.", "శక్తి ఆకు నుంచి గొంగళిపురుగుకు, ఆపై పక్షికి చేరుతుంది."),
+}
+
+
 def hero(topic_id, title, note, kicker, lang):
-    st.html(f"""<section class="lv-hero" lang="{lang}"><div>
+    illustration = _svg_image(drawing(topic_id), 350, 140, _ALT[topic_id][int(lang == "te")])
+    st.html(f"""<section class="lv-hero" lang="{escape(lang)}"><div>
     <div class="lv-kicker">{escape(kicker)}</div><h1>{escape(title)}</h1>
-    <p>{escape(note)}</p></div><svg viewBox="0 0 350 140" aria-hidden="true">{drawing(topic_id)}</svg></section>""")
+    <p>{escape(note)}</p></div>{illustration}</section>""")
 
 
 def block(title, body, lang, callout=False):

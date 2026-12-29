@@ -14,6 +14,15 @@ def click(page, text):
 
 
 def snapshot(page, name):
+    selectors = [".lv-brand img"]
+    if name in {"overview", "mobile", "telugu"}:
+        selectors.append(".lv-hero img")
+    for selector in selectors:
+        expect(page.locator(selector)).to_be_visible()
+        page.wait_for_function("""selector => {
+            const image = document.querySelector(selector);
+            return image && image.complete && image.naturalWidth > 0 && image.naturalHeight > 0;
+        }""", arg=selector)
     page.evaluate("document.fonts.ready")
     page.mouse.move(1, 1)
     page.screenshot(path=OUT / f"{name}.png", animations="disabled")
@@ -58,6 +67,9 @@ def check(page, mobile):
     page.locator('[data-testid="stSelectbox"]').last.locator('[data-baseweb="select"]').click()
     page.get_by_role("option", name="తెలుగు").first.click()
     expect(page.get_by_text("సాధన మొదలుపెట్టండి",exact=True)).to_be_visible()
+    expect(page.locator(".lv-hero h1")).to_have_text("సమాన భిన్నాలు")
+    expect(page.locator(".lv-hero h1")).to_be_visible()
+    page.locator('[data-testid="stMain"]').evaluate("el => el.scrollTop = 0")
     snapshot(page, "telugu")
 
 
