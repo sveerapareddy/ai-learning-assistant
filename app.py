@@ -23,7 +23,8 @@ def tr(en, te):
 def move(name):
     if name == "quiz" and "score" in state.get("attempt", {}):
         state.pop("attempt")
-    state["view"] = name
+    state["page"] = name
+    state["view_"+lang] = name
 
 
 def clear():
@@ -133,8 +134,12 @@ def practice_view(topic, grade, level, card):
         with st.container(border=True):
             for i, q in enumerate(a["items"]):
                 key = f'{a["id"]}_{lang}_{i}'
-                st.radio(f'{i+1}. {q["question"]}', q["options"], index=a["choices"][i],
+                if key not in state and a["choices"][i] is not None:
+                    state[key] = q["options"][a["choices"][i]]
+                st.radio(f'{i+1}. {q["question"]}', q["options"], index=None,
                          key=key, on_change=remember_pick, args=(i, key))
+            count = sum(choice is not None for choice in a["choices"])
+            st.caption(tr(f"{count} of 3 answered", f"3 ప్రశ్నల్లో {count} ప్రశ్నలకు జవాబిచ్చారు"))
             submitted = st.button(tr("Check answers", "జవాబులు చూడండి"), type="primary")
         if submitted and None in a["choices"]:
             st.warning(tr("Choose an answer for each question first.", "ముందుగా అన్ని ప్రశ్నలకు జవాబు ఎంచుకోండి."))
@@ -226,9 +231,11 @@ def main():
     brand()
     nav = {"lesson":tr("Lesson","పాఠం"),"quiz":tr("Practice","సాధన"),
            "progress":tr("Progress","ప్రగతి"),"plan":tr("Teacher","బోధన")}
-    state.setdefault("view", "lesson")
-    v = st.segmented_control("View", list(nav), format_func=nav.get, key="view",
+    view_key = "view_" + lang
+    state.setdefault(view_key, state.get("page", "lesson"))
+    v = st.segmented_control("View", list(nav), format_func=nav.get, key=view_key,
                              required=True, label_visibility="collapsed", width="stretch")
+    state.page = v
     available = {i["id"]:i for i in engine.catalog(lang)}
     base = {i["id"]:i for i in engine.catalog()}
     subjects = list(dict.fromkeys(i["subject"] for i in base.values()))

@@ -44,7 +44,7 @@ class StudioTests(unittest.TestCase):
         self.check()
 
     def view(self, key):
-        self.app.button_group(key="view").select(key).run()
+        self.app.button_group(key="view_en").select(key).run()
         self.check()
 
     def answer(self, count):
@@ -77,7 +77,7 @@ class StudioTests(unittest.TestCase):
         self.assertIn(card["topic"], body)
         self.assertLess(body.index(card["example"]), body.index(card["explanation"]))
         self.assertIn(card["source"]["url"], captions(app))
-        self.assertEqual(app.button_group(key="view").options[1], "సాధన")
+        self.assertEqual(app.button_group(key="view_te").options[1], "సాధన")
         app.button(key="practice").click().run()
         self.check()
         self.assertEqual(app.session_state["attempt"]["identity"], ("matter", 8, "te"))
@@ -153,7 +153,7 @@ class StudioTests(unittest.TestCase):
         self.check()
         self.assertEqual(app.dataframe[0].value["Topic"].tolist(), ["Ratios"])
         other = self.launch()
-        other.button_group(key="view").select("progress").run()
+        other.button_group(key="view_en").select("progress").run()
         self.assertFalse(other.exception)
         self.assertFalse(other.dataframe)
         self.assertEqual(len(engine.history(app.session_state["db"])), 2)
@@ -177,6 +177,18 @@ class StudioTests(unittest.TestCase):
         self.assertEqual(app.selectbox(key="topic_Science_en").value, "matter")
         app.selectbox(key="subject_en").select("Mathematics").run()
         self.assertEqual(app.selectbox(key="topic_Mathematics_en").value, "ratios")
+
+    def test_rapid_selections_register_once_and_translate(self):
+        app = self.app
+        self.view("quiz")
+        for i in range(3):
+            app.radio[i].set_value(app.radio[i].options[0]).run()
+            self.assertIn(f"{i+1} of 3 answered", captions(app))
+        app.selectbox(key="language").select("te").run()
+        self.assertEqual(app.button_group(key="view_te").value, "quiz")
+        self.assertEqual([r.value for r in app.radio], [r.options[0] for r in app.radio])
+        self.click("జవాబులు చూడండి")
+        self.assertEqual(len(engine.history(app.session_state["db"])), 1)
 
     def test_partial_and_scored_round_survive_language_switch(self):
         app = self.app

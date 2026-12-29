@@ -49,8 +49,15 @@ def check(page, mobile):
     expect(page.get_by_text("AI study prompt · FLAN-T5",exact=False)).to_be_visible(timeout=75000)
     click(page,"Start practice")
     expect(page.get_by_text("Check answers",exact=True)).to_be_visible()
-    for radio in page.locator('[data-testid="stRadio"]').all():
-        radio.locator('label[data-baseweb="radio"]').first.click()
+    # Streamlit sends a separate change event for every answer. Verify the
+    # server has acknowledged each one, including the very last selection.
+    choices = page.locator('label[data-baseweb="radio"]')
+    expect(choices).to_have_count(9)
+    for i in range(3):
+        option = choices.nth(i * 3)
+        option.click(position={"x": 10, "y": 12})
+        expect(option.locator("input")).to_be_checked()
+        expect(page.get_by_text(f"{i+1} of 3 answered", exact=True)).to_be_visible()
     click(page,"Check answers")
     expect(page.get_by_text("Your score",exact=True)).to_be_visible()
     click(page,"View progress")
