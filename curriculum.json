@@ -1,0 +1,1863 @@
+[
+  {
+    "id": "fractions",
+    "subject": {
+      "en": "Mathematics",
+      "te": "గణితం"
+    },
+    "topic": {
+      "en": "Equivalent fractions",
+      "te": "సమాన భిన్నాలు"
+    },
+    "source": {
+      "title": "Prealgebra 2e · 4.1 Visualize Fractions",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions",
+      "license": "CC BY-NC-SA 4.0"
+    },
+    "objective": {
+      "en": "Show with a diagram and numbers why two fractions represent the same amount of a whole.",
+      "te": "రెండు భిన్నాలు ఒకే మొత్తంలో సమాన భాగాన్ని ఎలా సూచిస్తాయో బొమ్మతో, సంఖ్యలతో చూపడం."
+    },
+    "activity": {
+      "en": "Draw two equal strips. Shade half of one and two quarters of the other. Compare the shaded lengths, then make another matching pair.",
+      "te": "ఒకే పొడవున్న రెండు పట్టీలు గీయండి. ఒకదానిలో సగానికి, మరొకదానిలో నాలుగింట రెండు భాగాలకు రంగు వేయండి. రంగు వేసిన పొడవులను పోల్చి, మరో జత సమాన భిన్నాలను చూపండి."
+    },
+    "keywords": {
+      "en": "fraction numerator denominator equal parts simplify scale compare equivalent shading whole",
+      "te": "భిన్నం లవం హారం సమాన భాగాలు సంక్షిప్త రూపం సమాన భిన్నాలు పోలిక"
+    },
+    "levels": [
+      {
+        "level": 1,
+        "explanation": {
+          "en": "A fraction describes equal parts of a whole. The bottom number counts all the parts. The top number counts the parts you choose. Two fractions can describe the same share.",
+          "te": "ఒక మొత్తాన్ని సమ భాగాలుగా పంచినప్పుడు అందులో కొంత భాగాన్ని భిన్నంతో చూపవచ్చు. కింది సంఖ్య (హారం) మొత్తం భాగాల సంఖ్యను, పై సంఖ్య (లవం) తీసుకున్న భాగాల సంఖ్యను తెలుపుతాయి. వేర్వేరు భిన్నాలు ఒకే భాగాన్ని సూచించవచ్చు."
+        },
+        "example": {
+          "en": "Shade one half of a paper strip. Split each half into two equal pieces. Now 2 of the 4 pieces are shaded. The shaded length stays the same, so 1/2 = 2/4.",
+          "te": "కాగితపు పట్టీలో సగానికి రంగు వేయండి. ప్రతి సగాన్నీ రెండు సమ భాగాలుగా చేయండి. ఇప్పుడు 4 భాగాల్లో 2 భాగాలకు రంగు ఉంది. రంగు వేసిన పొడవు మారలేదు కాబట్టి 1/2 = 2/4."
+        },
+        "hint": {
+          "en": "Use strips of the same length and count all the equal pieces before counting the shaded ones.",
+          "te": "ఒకే పొడవున్న పట్టీలు తీసుకోండి. ముందుగా సమ భాగాలన్నీ లెక్కించి, ఆ తర్వాత రంగు వేసిన భాగాలను లెక్కించండి."
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "A strip has 5 equal parts. You colour 2. Which fraction is coloured?",
+              "te": "పట్టీలో 5 సమ భాగాలున్నాయి. అందులో 2 భాగాలకు రంగు వేశారు. రంగు వేసిన భాగాన్ని ఏ భిన్నం సూచిస్తుంది?"
+            },
+            "options": [
+              {
+                "en": "5/2",
+                "te": "5/2"
+              },
+              {
+                "en": "2/5",
+                "te": "2/5"
+              },
+              {
+                "en": "2/3",
+                "te": "2/3"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "The 2 coloured parts go on top. All 5 parts go on the bottom.",
+              "te": "రంగు వేసిన 2 భాగాలు లవంలో, మొత్తం 5 భాగాలు హారంలో వస్తాయి."
+            }
+          },
+          {
+            "question": {
+              "en": "Which fraction has the same value as 1/2?",
+              "te": "ఏ భిన్నం విలువ 1/2కు సమానం?"
+            },
+            "options": [
+              {
+                "en": "3/6",
+                "te": "3/6"
+              },
+              {
+                "en": "1/6",
+                "te": "1/6"
+              },
+              {
+                "en": "4/6",
+                "te": "4/6"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "Half of 6 equal pieces is 3 pieces, so 3/6 = 1/2.",
+              "te": "6 సమ భాగాల్లో సగం అంటే 3 భాగాలు. అందుకే 3/6 = 1/2."
+            }
+          },
+          {
+            "question": {
+              "en": "In 3/8, how many equal parts make up the whole?",
+              "te": "3/8లో మొత్తం ఎన్ని సమ భాగాలుగా విభజించారు?"
+            },
+            "options": [
+              {
+                "en": "3",
+                "te": "3"
+              },
+              {
+                "en": "5",
+                "te": "5"
+              },
+              {
+                "en": "8",
+                "te": "8"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "The denominator 8 tells you the number of equal parts in the whole.",
+              "te": "హారం 8 కాబట్టి మొత్తాన్ని 8 సమ భాగాలుగా విభజించారు."
+            }
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "explanation": {
+          "en": "Multiply the numerator and denominator by the same positive whole number to make an equivalent fraction. To simplify, divide both by a common factor.",
+          "te": "లవం, హారం రెండింటినీ ఒకే ధన పూర్ణసంఖ్యతో గుణిస్తే సమాన భిన్నం వస్తుంది. భిన్నాన్ని సరళీకరించడానికి రెండింటినీ ఒకే ఉమ్మడి కారణాంకంతో భాగించండి."
+        },
+        "example": {
+          "en": "Each third of a ribbon is cut into four equal pieces. The same two thirds now cover 2 × 4 = 8 pieces out of 3 × 4 = 12. So 2/3 = 8/12.",
+          "te": "రిబ్బన్‌ను మూడు సమ భాగాలుగా చేసి, ప్రతి భాగాన్నీ నాలుగు సమ భాగాలుగా కత్తిరించండి. మొదట తీసుకున్న రెండు భాగాలు ఇప్పుడు 2 × 4 = 8 ముక్కలు. మొత్తం 3 × 4 = 12 ముక్కలు. కాబట్టి 2/3 = 8/12."
+        },
+        "hint": {
+          "en": "Find the factor that changes one denominator into the other. Apply it to the numerator too.",
+          "te": "ఒక హారాన్ని ఏ సంఖ్యతో గుణిస్తే మరో హారం వస్తుందో చూడండి. లవాన్నీ అదే సంఖ్యతో గుణించండి."
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "Complete the equality 3/5 = ?/20.",
+              "te": "3/5 = ?/20లో తప్పిపోయిన సంఖ్య ఏది?"
+            },
+            "options": [
+              {
+                "en": "6",
+                "te": "6"
+              },
+              {
+                "en": "15",
+                "te": "15"
+              },
+              {
+                "en": "12",
+                "te": "12"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "5 × 4 = 20, so multiply the numerator by 4 as well. 3 × 4 = 12.",
+              "te": "5 × 4 = 20 కాబట్టి లవాన్నీ 4తో గుణించాలి. 3 × 4 = 12."
+            }
+          },
+          {
+            "question": {
+              "en": "What is 12/18 in simplest form?",
+              "te": "12/18 యొక్క సరళ రూపం ఏది?"
+            },
+            "options": [
+              {
+                "en": "2/3",
+                "te": "2/3"
+              },
+              {
+                "en": "6/9",
+                "te": "6/9"
+              },
+              {
+                "en": "3/4",
+                "te": "3/4"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "Divide 12 and 18 by 6 to get 2/3. The fraction 6/9 is equal but can still be reduced.",
+              "te": "12, 18లను 6తో భాగిస్తే 2/3 వస్తుంది. 6/9 కూడా సమానమే కానీ దాన్ని ఇంకా సరళీకరించవచ్చు."
+            }
+          },
+          {
+            "question": {
+              "en": "Which operation keeps the value of 4/7 unchanged?",
+              "te": "ఏ మార్పు చేస్తే 4/7 విలువ మారదు?"
+            },
+            "options": [
+              {
+                "en": "Add 2 to both numbers",
+                "te": "రెండింటికీ 2 కలపడం"
+              },
+              {
+                "en": "Double both numbers",
+                "te": "రెండింటినీ రెట్టింపు చేయడం"
+              },
+              {
+                "en": "Double only the top number",
+                "te": "లవాన్ని మాత్రమే రెట్టింపు చేయడం"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "Doubling both gives 8/14. Each part is half as big, and twice as many are selected.",
+              "te": "రెండింటినీ రెట్టింపు చేస్తే 8/14 వస్తుంది. ఒక్కో భాగం పరిమాణం సగమైనా తీసుకున్న భాగాల సంఖ్య రెట్టింపు అయింది."
+            }
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "explanation": {
+          "en": "To compare fractions, rewrite them with the same denominator. Each part now has the same size when the whole is the same, so the larger numerator gives the larger share.",
+          "te": "భిన్నాలను పోల్చాలంటే వాటిని ఒకే హారం గల సమాన భిన్నాలుగా మార్చండి. మొత్తం ఒకటే అయినప్పుడు ఒక్కో భాగం పరిమాణం సమానంగా ఉంటుంది. అప్పుడు పెద్ద లవం ఉన్న భిన్నం విలువ ఎక్కువ."
+        },
+        "example": {
+          "en": "Two gardens of equal area have vegetables on 3/4 and 5/8 of their land. Since 3/4 = 6/8, the first has 1/8 of a garden more under vegetables.",
+          "te": "సమాన విస్తీర్ణం గల రెండు తోటల్లో వరుసగా 3/4, 5/8 భాగాల్లో కూరగాయలు పండిస్తున్నారు. 3/4 = 6/8 కాబట్టి మొదటి తోటలో కూరగాయలు పండించే స్థలం రెండో తోట కంటే మొత్తం తోట విస్తీర్ణంలో 1/8 వంతు ఎక్కువ."
+        },
+        "hint": {
+          "en": "Choose a number that both denominators divide exactly. Check that the wholes have the same size before comparing actual amounts.",
+          "te": "రెండు హారాలతో నిశ్శేషంగా భాగించగల సంఖ్యను ఎంచుకోండి. వాస్తవ పరిమాణాలను పోల్చే ముందు మొత్తం పరిమాణాలు సమానమో లేదో చూడండి."
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "Which is larger, 2/3 or 3/5?",
+              "te": "2/3, 3/5లో ఏది పెద్దది?"
+            },
+            "options": [
+              {
+                "en": "3/5",
+                "te": "3/5"
+              },
+              {
+                "en": "2/3",
+                "te": "2/3"
+              },
+              {
+                "en": "They are equal",
+                "te": "రెండూ సమానమే"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "In fifteenths, 2/3 = 10/15 and 3/5 = 9/15. Ten parts exceed nine.",
+              "te": "హారం 15గా మారిస్తే 2/3 = 10/15, 3/5 = 9/15. పది భాగాలు తొమ్మిది భాగాల కంటే ఎక్కువ."
+            }
+          },
+          {
+            "question": {
+              "en": "A tank is 7/12 full. What fraction of its capacity is above half?",
+              "te": "ట్యాంకులో 7/12 వంతు నీరుంది. సగం కంటే ఎంత భాగం ఎక్కువగా ఉంది?"
+            },
+            "options": [
+              {
+                "en": "1/12",
+                "te": "1/12"
+              },
+              {
+                "en": "5/12",
+                "te": "5/12"
+              },
+              {
+                "en": "1/6",
+                "te": "1/6"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "Half is 6/12. The difference is 7/12 − 6/12 = 1/12.",
+              "te": "సగం అంటే 6/12. తేడా 7/12 − 6/12 = 1/12."
+            }
+          },
+          {
+            "question": {
+              "en": "Is half of a 6 m rope as long as two quarters of an 8 m rope?",
+              "te": "6 మీటర్ల తాడులో సగం, 8 మీటర్ల తాడులో నాలుగింట రెండు భాగాలు ఒకే పొడవు ఉంటాయా?"
+            },
+            "options": [
+              {
+                "en": "Yes, both are 3 m",
+                "te": "అవును, రెండూ 3 మీటర్లు"
+              },
+              {
+                "en": "Yes, both are 4 m",
+                "te": "అవును, రెండూ 4 మీటర్లు"
+              },
+              {
+                "en": "No, they are 3 m and 4 m",
+                "te": "కాదు, వాటి పొడవులు 3 మీటర్లు, 4 మీటర్లు"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "The fractions are equal, but the original lengths differ. Half of 6 m is 3 m, while half of 8 m is 4 m.",
+              "te": "భిన్నాలు సమానమైనా మొదటి పొడవులు వేరు. 6 మీటర్లలో సగం 3 మీటర్లు, 8 మీటర్లలో సగం 4 మీటర్లు."
+            }
+          }
+        ],
+        "source": {
+          "title": "Prealgebra 2e · 4.5 Add and Subtract Fractions with Different Denominators",
+          "url": "https://openstax.org/books/prealgebra-2e/pages/4-5-add-and-subtract-fractions-with-different-denominators",
+          "license": "CC BY-NC-SA 4.0"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ratios",
+    "subject": {
+      "en": "Mathematics",
+      "te": "గణితం"
+    },
+    "topic": {
+      "en": "Ratios",
+      "te": "నిష్పత్తులు"
+    },
+    "source": {
+      "title": "Prealgebra 2e · 5.6 Ratios and Rate",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "license": "CC BY-NC-SA 4.0"
+    },
+    "objective": {
+      "en": "Write an ordered ratio and use it to find a missing quantity.",
+      "te": "ఇచ్చిన క్రమంలో నిష్పత్తి రాసి, దాని సాయంతో తెలియని పరిమాణాన్ని కనుగొనడం."
+    },
+    "activity": {
+      "en": "Arrange red and blue counters in groups of 2 red and 3 blue. Compare one group with four groups. Write red to blue and red to total for each.",
+      "te": "ప్రతి గుంపులో 2 ఎర్ర పూసలు, 3 నీలి పూసలు ఉంచండి. ఒక గుంపును నాలుగు గుంపులతో పోల్చండి. ప్రతిసారీ ఎర్ర పూసలకు నీలి పూసలకు మధ్య, ఎర్ర పూసలకు మొత్తం పూసలకు మధ్య నిష్పత్తులను రాయండి."
+    },
+    "keywords": {
+      "en": "ratio compare order simplify scale parts total proportion mixture",
+      "te": "నిష్పత్తి పోలిక క్రమం భాగాలు మొత్తం మిశ్రమం అనుపాతం"
+    },
+    "levels": [
+      {
+        "level": 1,
+        "explanation": {
+          "en": "A ratio compares two quantities in a chosen order. The ratio 2 to 3 is written 2:3. Reversing the order changes which quantity comes first.",
+          "te": "రెండు పరిమాణాలను ఒక క్రమంలో పోల్చేదే నిష్పత్తి. రెండుకు మూడుకు మధ్య నిష్పత్తిని 2:3 అని రాస్తాం. క్రమం మారితే ముందుగా పోల్చే పరిమాణం మారుతుంది."
+        },
+        "example": {
+          "en": "A plate holds 3 guavas and 5 mangoes. Guavas to mangoes is 3:5. Guavas to all fruit is 3:8.",
+          "te": "పళ్లెంలో 3 జామపండ్లు, 5 మామిడిపండ్లు ఉన్నాయి. జామపండ్లకు మామిడిపండ్లకు నిష్పత్తి 3:5. జామపండ్లకు మొత్తం పండ్లకు నిష్పత్తి 3:8."
+        },
+        "hint": {
+          "en": "Name the two groups in order. Does the second number describe one group or the total?",
+          "te": "రెండు గుంపుల పేర్లను క్రమంలో చెప్పండి. రెండో సంఖ్య ఒక గుంపునా, మొత్తాన్నా సూచిస్తుంది?"
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "A box has 4 pens and 7 pencils. What is the ratio of pens to pencils?",
+              "te": "పెట్టెలో 4 పెన్నులు, 7 పెన్సిళ్లు ఉన్నాయి. పెన్నులకు పెన్సిళ్లకు నిష్పత్తి ఎంత?"
+            },
+            "options": [
+              {
+                "en": "7:4",
+                "te": "7:4"
+              },
+              {
+                "en": "4:11",
+                "te": "4:11"
+              },
+              {
+                "en": "4:7",
+                "te": "4:7"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "Pens come first, so write 4 before 7.",
+              "te": "ముందు పెన్నుల సంఖ్య 4, తర్వాత పెన్సిళ్ల సంఖ్య 7 రాయాలి."
+            }
+          },
+          {
+            "question": {
+              "en": "There are 2 white and 3 green beads. What is the ratio of white beads to all beads?",
+              "te": "2 తెల్ల పూసలు, 3 ఆకుపచ్చ పూసలు ఉన్నాయి. తెల్ల పూసలకు మొత్తం పూసలకు నిష్పత్తి ఎంత?"
+            },
+            "options": [
+              {
+                "en": "2:5",
+                "te": "2:5"
+              },
+              {
+                "en": "2:3",
+                "te": "2:3"
+              },
+              {
+                "en": "3:5",
+                "te": "3:5"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "There are 2 + 3 = 5 beads in all. Compare 2 with 5.",
+              "te": "మొత్తం 2 + 3 = 5 పూసలు. తెల్ల పూసలు 2 కాబట్టి నిష్పత్తి 2:5."
+            }
+          },
+          {
+            "question": {
+              "en": "Cats to dogs is 3:2. What is dogs to cats?",
+              "te": "పిల్లులకు కుక్కలకు నిష్పత్తి 3:2. కుక్కలకు పిల్లులకు నిష్పత్తి ఎంత?"
+            },
+            "options": [
+              {
+                "en": "3:2",
+                "te": "3:2"
+              },
+              {
+                "en": "2:3",
+                "te": "2:3"
+              },
+              {
+                "en": "2:5",
+                "te": "2:5"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "Switch the order of the animals and the two numbers together.",
+              "te": "జంతువుల క్రమం మార్చితే వాటి సంఖ్యల క్రమం కూడా మారుతుంది."
+            }
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "explanation": {
+          "en": "Equivalent ratios describe the same comparison. Multiply or divide both quantities by the same positive number. Use the same units before simplifying lengths.",
+          "te": "సమాన నిష్పత్తులు ఒకే పోలికను చూపుతాయి. రెండు పరిమాణాలనూ ఒకే ధన సంఖ్యతో గుణించండి లేదా భాగించండి. పొడవులను పోల్చే ముందు ఒకే ప్రమాణంలోకి మార్చండి."
+        },
+        "example": {
+          "en": "Mix 2 cups of juice with 5 cups of water. For three batches, use 6 cups of juice and 15 cups of water. The ratio stays 2:5.",
+          "te": "2 కప్పుల పండ్ల రసానికి 5 కప్పుల నీరు కలపండి. మూడింతలు చేయాలంటే 6 కప్పుల రసానికి 15 కప్పుల నీరు కలపాలి. నిష్పత్తి 2:5గానే ఉంటుంది."
+        },
+        "hint": {
+          "en": "Find how many copies of the first group you need. Make the same number of copies of the second.",
+          "te": "మొదటి పరిమాణం ఎన్ని రెట్లు అయిందో చూసి, రెండోదాన్ని కూడా అన్ని రెట్లు చేయండి."
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "Which is the simplest form of 18:12?",
+              "te": "18:12 నిష్పత్తి సరళ రూపం ఏది?"
+            },
+            "options": [
+              {
+                "en": "9:6",
+                "te": "9:6"
+              },
+              {
+                "en": "3:2",
+                "te": "3:2"
+              },
+              {
+                "en": "6:4",
+                "te": "6:4"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "Divide both numbers by 6. Only 3:2 has no further common factor greater than 1.",
+              "te": "రెండు సంఖ్యలనూ 6తో భాగించండి. 3, 2లకు 1 కంటే పెద్ద ఉమ్మడి కారణాంకం లేదు."
+            }
+          },
+          {
+            "question": {
+              "en": "Rice to dal is 3:1 by cups. How many cups of dal go with 12 cups of rice?",
+              "te": "కప్పుల లెక్కన బియ్యానికి పప్పుకు నిష్పత్తి 3:1. 12 కప్పుల బియ్యానికి ఎన్ని కప్పుల పప్పు కావాలి?"
+            },
+            "options": [
+              {
+                "en": "3",
+                "te": "3"
+              },
+              {
+                "en": "9",
+                "te": "9"
+              },
+              {
+                "en": "4",
+                "te": "4"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "12 is four times 3. Use 1 × 4 = 4 cups of dal.",
+              "te": "12 అనేది 3కు నాలుగింతలు. అందుకే 1 × 4 = 4 కప్పుల పప్పు కావాలి."
+            }
+          },
+          {
+            "question": {
+              "en": "What is the simplest ratio of 1 m to 25 cm?",
+              "te": "1 మీటరుకు 25 సెంటీమీటర్లకు మధ్య నిష్పత్తి సరళ రూపం ఏది?"
+            },
+            "options": [
+              {
+                "en": "4:1",
+                "te": "4:1"
+              },
+              {
+                "en": "1:25",
+                "te": "1:25"
+              },
+              {
+                "en": "1:4",
+                "te": "1:4"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "1 m = 100 cm. Dividing 100:25 by 25 gives 4:1.",
+              "te": "1 మీటరు = 100 సెంటీమీటర్లు. 100:25లో రెండింటినీ 25తో భాగిస్తే 4:1 వస్తుంది."
+            }
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "explanation": {
+          "en": "To split a total in a given ratio, add the ratio numbers to count the equal shares. Divide the total by that count. Multiply the result by each ratio number.",
+          "te": "మొత్తాన్ని ఒక నిష్పత్తిలో పంచడానికి ఆ నిష్పత్తిలోని సంఖ్యలను కలపండి. వచ్చిన సంఖ్యతో మొత్తాన్ని భాగిస్తే ఒక వాటా తెలుస్తుంది. దాన్ని నిష్పత్తిలోని ఒక్కో సంఖ్యతో గుణించండి."
+        },
+        "example": {
+          "en": "Share 35 cards in the ratio 2:5. The 7 equal shares contain 5 cards each. Give one group 10 cards and the other 25.",
+          "te": "35 కార్డులను 2:5 నిష్పత్తిలో పంచాలి. 7 సమాన వాటాల్లో ఒక్కో వాటాకు 5 కార్డులు వస్తాయి. ఒక గుంపుకు 10, మరో గుంపుకు 25 ఇవ్వాలి."
+        },
+        "hint": {
+          "en": "Check both the total and the simplified ratio of the two answers.",
+          "te": "రెండు జవాబుల మొత్తాన్నీ, వాటి నిష్పత్తి సరళ రూపాన్నీ తనిఖీ చేయండి."
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "Divide 24 in the ratio 1:3. What is the smaller share?",
+              "te": "24ను 1:3 నిష్పత్తిలో పంచితే చిన్న వాటా ఎంత?"
+            },
+            "options": [
+              {
+                "en": "6",
+                "te": "6"
+              },
+              {
+                "en": "8",
+                "te": "8"
+              },
+              {
+                "en": "12",
+                "te": "12"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "There are 1 + 3 = 4 shares. One share is 24 ÷ 4 = 6.",
+              "te": "మొత్తం 1 + 3 = 4 వాటాలు. ఒక వాటా 24 ÷ 4 = 6."
+            }
+          },
+          {
+            "question": {
+              "en": "A bag holds 45 red and blue beads in the ratio 4:5. How many are blue?",
+              "te": "సంచిలో ఎర్ర, నీలి పూసలు 4:5 నిష్పత్తిలో ఉన్నాయి. మొత్తం 45 పూసల్లో నీలి పూసలు ఎన్ని?"
+            },
+            "options": [
+              {
+                "en": "20",
+                "te": "20"
+              },
+              {
+                "en": "9",
+                "te": "9"
+              },
+              {
+                "en": "25",
+                "te": "25"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "Each of 9 parts holds 5 beads. Blue takes 5 parts, so 5 × 5 = 25.",
+              "te": "9 వాటాల్లో ఒక్కో వాటాకు 5 పూసలు. నీలి పూసలు 5 వాటాలు కాబట్టి 5 × 5 = 25."
+            }
+          },
+          {
+            "question": {
+              "en": "Which pair adds to 42 and has ratio 3:4?",
+              "te": "ఏ జతలో సంఖ్యల మొత్తం 42, నిష్పత్తి 3:4?"
+            },
+            "options": [
+              {
+                "en": "14 and 28",
+                "te": "14, 28"
+              },
+              {
+                "en": "18 and 24",
+                "te": "18, 24"
+              },
+              {
+                "en": "21 and 21",
+                "te": "21, 21"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "42 ÷ 7 = 6 in each part. Multiply 6 by 3 and 4 to get 18 and 24.",
+              "te": "ఒక వాటా 42 ÷ 7 = 6. దాన్ని 3తో, 4తో గుణిస్తే 18, 24 వస్తాయి."
+            }
+          }
+        ],
+        "source": {
+          "title": "Prealgebra 2e · 6.5 Solve Proportions and their Applications",
+          "url": "https://openstax.org/books/prealgebra-2e/pages/6-5-solve-proportions-and-their-applications",
+          "license": "CC BY-NC-SA 4.0"
+        }
+      }
+    ]
+  },
+  {
+    "id": "percentages",
+    "subject": {
+      "en": "Mathematics",
+      "te": "గణితం"
+    },
+    "topic": {
+      "en": "Percentages",
+      "te": "శాతాలు"
+    },
+    "source": {
+      "title": "Prealgebra 2e · 6.1 Understand Percent",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/6-1-understand-percent",
+      "license": "CC BY-NC-SA 4.0"
+    },
+    "objective": {
+      "en": "Find a percentage of a quantity and explain which quantity represents 100%.",
+      "te": "ఇచ్చిన పరిమాణంలో కొంత శాతాన్ని కనుగొని, 100% దేన్ని సూచిస్తుందో వివరించడం."
+    },
+    "activity": {
+      "en": "Shade 25 squares on a grid of 100. Draw a second grid of 20 squares. Shade the same percentage and compare the counts.",
+      "te": "100 గళ్లలో 25 గళ్లకు రంగు వేయండి. మరో 20 గళ్ల పట్టిక గీయండి. అంతే శాతం గళ్లకు రంగు వేసి రెండు పట్టికల్లో సంఖ్యలను పోల్చండి."
+    },
+    "keywords": {
+      "en": "percent percentage hundred part whole fraction decimal discount original price",
+      "te": "శాతం వంద భాగం మొత్తం భిన్నం దశాంశం తగ్గింపు అసలు ధర"
+    },
+    "levels": [
+      {
+        "level": 1,
+        "explanation": {
+          "en": "Percent means per hundred. A full hundred-square grid is 100%. Half of it is 50% and a quarter is 25%.",
+          "te": "శాతం అంటే ప్రతి వందలో ఎన్ని అని. వంద గళ్ల పట్టిక మొత్తం 100%. అందులో సగం 50%, పావు భాగం 25%."
+        },
+        "example": {
+          "en": "Out of 100 seeds, 72 sprout. The fraction that sprouts is 72/100, written as 72%.",
+          "te": "100 విత్తనాల్లో 72 మొలిచాయి. మొలిచిన భాగం 72/100. దీన్ని 72% అని రాస్తాం."
+        },
+        "hint": {
+          "en": "Imagine 100 equal spaces. How many are filled?",
+          "te": "100 సమాన గడులు ఊహించండి. అందులో ఎన్ని నిండి ఉన్నాయి?"
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "What fraction represents 35%?",
+              "te": "35%ను ఏ భిన్నం సూచిస్తుంది?"
+            },
+            "options": [
+              {
+                "en": "35/10",
+                "te": "35/10"
+              },
+              {
+                "en": "35/100",
+                "te": "35/100"
+              },
+              {
+                "en": "100/35",
+                "te": "100/35"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "The symbol % means the denominator is 100 when 35 is the numerator.",
+              "te": "35% అంటే వందలో 35. లవం 35, హారం 100."
+            }
+          },
+          {
+            "question": {
+              "en": "Which percent equals one half?",
+              "te": "సగం అంటే ఎంత శాతం?"
+            },
+            "options": [
+              {
+                "en": "25%",
+                "te": "25%"
+              },
+              {
+                "en": "5%",
+                "te": "5%"
+              },
+              {
+                "en": "50%",
+                "te": "50%"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "Half of 100 is 50, so 1/2 = 50%.",
+              "te": "100లో సగం 50 కాబట్టి 1/2 = 50%."
+            }
+          },
+          {
+            "question": {
+              "en": "Of 100 tiles, 18 are yellow. What percent are yellow?",
+              "te": "100 పలకల్లో 18 పసుపు రంగులో ఉన్నాయి. పసుపు రంగు పలకలు ఎంత శాతం?"
+            },
+            "options": [
+              {
+                "en": "18%",
+                "te": "18%"
+              },
+              {
+                "en": "82%",
+                "te": "82%"
+              },
+              {
+                "en": "1.8%",
+                "te": "1.8%"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "18 out of every 100 is exactly 18%.",
+              "te": "ప్రతి 100లో 18 అంటే 18%."
+            }
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "explanation": {
+          "en": "To find a percent of a total, multiply the total by the percent divided by 100. To find what percent a part represents, divide the part by the total and multiply by 100.",
+          "te": "మొత్తంలో కొంత శాతాన్ని కనుగొనాలంటే మొత్తాన్ని ఆ శాతంతో గుణించి 100తో భాగించాలి. ఒక భాగం ఎంత శాతమో తెలుసుకోవాలంటే భాగాన్ని మొత్తంతో భాగించి 100తో గుణించాలి."
+        },
+        "example": {
+          "en": "20% of 60 is 60 × 20/100 = 12. To check, 12 ÷ 60 × 100 = 20%.",
+          "te": "60లో 20% అంటే 60 × 20/100 = 12. తనిఖీ చేస్తే 12 ÷ 60 × 100 = 20%."
+        },
+        "hint": {
+          "en": "Check which number stands for the whole before choosing a calculation.",
+          "te": "లెక్క మొదలుపెట్టే ముందు ఏ సంఖ్య మొత్తాన్ని సూచిస్తుందో చూడండి."
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "What is 25% of 80?",
+              "te": "80లో 25% ఎంత?"
+            },
+            "options": [
+              {
+                "en": "20",
+                "te": "20"
+              },
+              {
+                "en": "25",
+                "te": "25"
+              },
+              {
+                "en": "40",
+                "te": "40"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "25% is a quarter. Divide 80 by 4 to get 20.",
+              "te": "25% అంటే పావు భాగం. 80ని 4తో భాగిస్తే 20 వస్తుంది."
+            }
+          },
+          {
+            "question": {
+              "en": "What percentage is 9 out of 30?",
+              "te": "30లో 9 అంటే ఎంత శాతం?"
+            },
+            "options": [
+              {
+                "en": "9%",
+                "te": "9%"
+              },
+              {
+                "en": "30%",
+                "te": "30%"
+              },
+              {
+                "en": "3%",
+                "te": "3%"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "9 ÷ 30 = 0.3, which is 30/100 or 30%.",
+              "te": "9 ÷ 30 = 0.3. ఇది 30/100కి సమానం కాబట్టి 30%."
+            }
+          },
+          {
+            "question": {
+              "en": "Which decimal is 7%?",
+              "te": "7%కి సమానమైన దశాంశం ఏది?"
+            },
+            "options": [
+              {
+                "en": "0.7",
+                "te": "0.7"
+              },
+              {
+                "en": "7.0",
+                "te": "7.0"
+              },
+              {
+                "en": "0.07",
+                "te": "0.07"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "Divide 7 by 100. The 7 moves two places to the right of the decimal point.",
+              "te": "7ని 100తో భాగించండి. దశాంశ బిందువుకు కుడివైపు రెండో స్థానంలో 7 వస్తుంది."
+            }
+          }
+        ],
+        "source": {
+          "title": "Prealgebra 2e · 6.2 Solve General Applications of Percent",
+          "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent",
+          "license": "CC BY-NC-SA 4.0"
+        }
+      },
+      {
+        "level": 3,
+        "explanation": {
+          "en": "A percentage change compares the difference with the original value. A discount reduces a price. For two changes in a row, the second uses the updated amount.",
+          "te": "శాతం మార్పును లెక్కించేటప్పుడు తేడాను అసలు విలువతో పోల్చాలి. రాయితీతో ధర తగ్గుతుంది. వరుసగా రెండు మార్పులు జరిగితే రెండో మార్పును కొత్త విలువపై లెక్కించాలి."
+        },
+        "example": {
+          "en": "A ₹200 notebook is discounted by 15%. The saving is ₹30, so you pay ₹170. A later 10% discount on ₹170 saves another ₹17.",
+          "te": "₹200 నోటుపుస్తకంపై 15% రాయితీ అంటే ₹30 తగ్గుతుంది. ధర ₹170 అవుతుంది. ఈ కొత్త ధరపై మరో 10% రాయితీ అంటే ఇంకో ₹17 తగ్గుతుంది."
+        },
+        "hint": {
+          "en": "Label the starting amount for each step. Keep the reduction separate from the final price.",
+          "te": "ప్రతి దశ మొదట ఉన్న మొత్తాన్ని రాయండి. తగ్గిన మొత్తానికీ చివరి ధరకూ తేడా గుర్తించండి."
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "A ₹500 bag is 20% off. What is the sale price?",
+              "te": "₹500 సంచిపై 20% రాయితీ ఇస్తే అమ్మకపు ధర ఎంత?"
+            },
+            "options": [
+              {
+                "en": "₹100",
+                "te": "₹100"
+              },
+              {
+                "en": "₹480",
+                "te": "₹480"
+              },
+              {
+                "en": "₹400",
+                "te": "₹400"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "The saving is ₹100. Subtract it from ₹500 to get ₹400.",
+              "te": "రాయితీ ₹100. దాన్ని ₹500 నుంచి తీసివేస్తే ₹400 మిగులుతుంది."
+            }
+          },
+          {
+            "question": {
+              "en": "A count rises from 40 to 50. What is the percent increase?",
+              "te": "సంఖ్య 40 నుంచి 50కి పెరిగింది. పెరుగుదల ఎంత శాతం?"
+            },
+            "options": [
+              {
+                "en": "25%",
+                "te": "25%"
+              },
+              {
+                "en": "20%",
+                "te": "20%"
+              },
+              {
+                "en": "10%",
+                "te": "10%"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "The gain is 10 on the original 40. Calculate 10 ÷ 40 × 100 = 25%.",
+              "te": "అసలు 40పై పెరిగింది 10. కాబట్టి 10 ÷ 40 × 100 = 25%."
+            }
+          },
+          {
+            "question": {
+              "en": "Increase 100 by 10%, then reduce the result by 10%. What remains?",
+              "te": "100ని 10% పెంచి, వచ్చిన సంఖ్యను 10% తగ్గిస్తే ఎంత మిగులుతుంది?"
+            },
+            "options": [
+              {
+                "en": "100",
+                "te": "100"
+              },
+              {
+                "en": "99",
+                "te": "99"
+              },
+              {
+                "en": "90",
+                "te": "90"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "The first step gives 110. Its 10% is 11, leaving 110 − 11 = 99.",
+              "te": "మొదటి దశలో 110 వస్తుంది. అందులో 10% అంటే 11. కాబట్టి 110 − 11 = 99 మిగులుతుంది."
+            }
+          }
+        ],
+        "source": {
+          "title": "Prealgebra 2e · 6.3 Solve Sales Tax, Commission, and Discount Applications",
+          "url": "https://openstax.org/books/prealgebra-2e/pages/6-3-solve-sales-tax-commission-and-discount-applications",
+          "license": "CC BY-NC-SA 4.0"
+        }
+      }
+    ]
+  },
+  {
+    "id": "photosynthesis",
+    "subject": {
+      "en": "Science",
+      "te": "సామాన్య శాస్త్రం"
+    },
+    "topic": {
+      "en": "Photosynthesis",
+      "te": "కిరణజన్య సంయోగక్రియ"
+    },
+    "source": {
+      "title": "Concepts of Biology · 5.1 Overview of Photosynthesis",
+      "url": "https://openstax.org/books/concepts-biology/pages/5-1-overview-of-photosynthesis",
+      "license": "CC BY-NC-SA 4.0"
+    },
+    "objective": {
+      "en": "Draw the inputs and outputs of photosynthesis in a green leaf and explain the role of light.",
+      "te": "పచ్చని ఆకులో కిరణజన్య సంయోగక్రియకు కావలసినవి, ఏర్పడేవి బొమ్మలో చూపి కాంతి పాత్రను వివరించడం."
+    },
+    "activity": {
+      "en": "Draw a leaf. Add arrows for water, carbon dioxide, light, sugar and oxygen. Mark which arrow carries energy into the leaf. Compare diagrams in pairs.",
+      "te": "ఒక ఆకును గీయండి. నీరు, కార్బన్ డయాక్సైడ్, కాంతి, చక్కెర, ఆక్సిజన్‌లను బాణాలతో చూపండి. ఆకుకు శక్తి అందించే బాణాన్ని గుర్తించండి. ఇద్దరిద్దరుగా బొమ్మలను పోల్చండి."
+    },
+    "keywords": {
+      "en": "plant leaf photosynthesis chlorophyll chloroplast light carbon dioxide sugar oxygen water stomata",
+      "te": "మొక్క ఆకు కిరణజన్య సంయోగక్రియ పత్రహరితం హరితరేణువు కాంతి కార్బన్ డయాక్సైడ్ చక్కెర ఆక్సిజన్ నీరు పత్రరంధ్రాలు"
+    },
+    "levels": [
+      {
+        "level": 1,
+        "explanation": {
+          "en": "Green plants use light energy to make sugars from water and carbon dioxide. This process is called photosynthesis. It also releases oxygen.",
+          "te": "పచ్చని మొక్కలు కాంతి శక్తితో నీరు, కార్బన్ డయాక్సైడ్‌ల నుంచి చక్కెరలను తయారు చేసుకుంటాయి. దీన్నే కిరణజన్య సంయోగక్రియ అంటారు. ఈ ప్రక్రియలో ఆక్సిజన్ కూడా విడుదలవుతుంది."
+        },
+        "example": {
+          "en": "A bean plant gets water through its roots and carbon dioxide from the air. In light, its green leaves can use these to make sugars.",
+          "te": "చిక్కుడు మొక్క వేర్ల ద్వారా నీటిని, గాలి నుంచి కార్బన్ డయాక్సైడ్‌ను తీసుకుంటుంది. వెలుతురులో పచ్చని ఆకులు వీటితో చక్కెరలను తయారు చేస్తాయి."
+        },
+        "hint": {
+          "en": "Think of what goes into a leaf, what comes out and what supplies energy.",
+          "te": "ఆకులోకి ఏమి వెళ్తుంది, బయటకు ఏమి వస్తుంది, శక్తిని ఏది అందిస్తుంది అని ఆలోచించండి."
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "What supplies energy for photosynthesis in a garden?",
+              "te": "తోటలోని మొక్కలకు కిరణజన్య సంయోగక్రియ కోసం శక్తిని ఏది ఇస్తుంది?"
+            },
+            "options": [
+              {
+                "en": "Soil",
+                "te": "నేల"
+              },
+              {
+                "en": "Sunlight",
+                "te": "సూర్యకాంతి"
+              },
+              {
+                "en": "Oxygen",
+                "te": "ఆక్సిజన్"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "Leaves capture light energy from the Sun to make sugars.",
+              "te": "ఆకులు చక్కెరలు తయారు చేయడానికి సూర్యకాంతి నుంచి శక్తిని గ్రహిస్తాయి."
+            }
+          },
+          {
+            "question": {
+              "en": "Which gas does a plant take in to make sugars?",
+              "te": "చక్కెరలు తయారు చేయడానికి మొక్క ఏ వాయువును తీసుకుంటుంది?"
+            },
+            "options": [
+              {
+                "en": "Carbon dioxide",
+                "te": "కార్బన్ డయాక్సైడ్"
+              },
+              {
+                "en": "Oxygen",
+                "te": "ఆక్సిజన్"
+              },
+              {
+                "en": "Nitrogen",
+                "te": "నైట్రోజన్"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "Carbon dioxide from the air supplies the carbon in sugars.",
+              "te": "చక్కెరల్లో ఉండే కార్బన్ గాలిలోని కార్బన్ డయాక్సైడ్ నుంచి వస్తుంది."
+            }
+          },
+          {
+            "question": {
+              "en": "Which gas is released during photosynthesis in green leaves?",
+              "te": "పచ్చని ఆకుల్లో కిరణజన్య సంయోగక్రియ జరిగేటప్పుడు ఏ వాయువు విడుదలవుతుంది?"
+            },
+            "options": [
+              {
+                "en": "Nitrogen",
+                "te": "నైట్రోజన్"
+              },
+              {
+                "en": "Carbon dioxide",
+                "te": "కార్బన్ డయాక్సైడ్"
+              },
+              {
+                "en": "Oxygen",
+                "te": "ఆక్సిజన్"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "As a leaf uses light and water in this process, it releases oxygen.",
+              "te": "ఈ ప్రక్రియలో ఆకు కాంతి శక్తిని, నీటిని ఉపయోగించినప్పుడు ఆక్సిజన్ విడుదలవుతుంది."
+            }
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "explanation": {
+          "en": "In green leaf cells, photosynthesis takes place in chloroplasts. A green pigment called chlorophyll absorbs light. Tiny pores called stomata allow gases to pass between the leaf and the air.",
+          "te": "ఆకులోని పచ్చని కణాల్లో ఉండే హరితరేణువుల్లో కిరణజన్య సంయోగక్రియ జరుగుతుంది. పత్రహరితం అనే ఆకుపచ్చ వర్ణద్రవ్యం కాంతిని గ్రహిస్తుంది. పత్రరంధ్రాలు అనే సూక్ష్మ రంధ్రాల ద్వారా వాయువుల మార్పిడి జరుగుతుంది."
+        },
+        "example": {
+          "en": "Imagine a leaf enlarged many times. Carbon dioxide enters through a pore and travels to cells inside. Chlorophyll in the chloroplasts captures light energy.",
+          "te": "ఒక ఆకును బాగా పెద్దదిగా చేసి చూస్తున్నట్లు ఊహించండి. కార్బన్ డయాక్సైడ్ పత్రరంధ్రం గుండా లోపలి కణాలకు చేరుతుంది. హరితరేణువుల్లోని పత్రహరితం కాంతి శక్తిని గ్రహిస్తుంది."
+        },
+        "hint": {
+          "en": "Match three roles with three structures. Look for a pore, a part inside a cell and a pigment.",
+          "te": "రంధ్రం, కణంలో ఉండే భాగం, వర్ణద్రవ్యం అనే మూడింటినీ గుర్తించి వాటి పనులను జతపరచండి."
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "Which pigment absorbs light in green leaves?",
+              "te": "పచ్చని ఆకుల్లో కాంతిని గ్రహించే వర్ణద్రవ్యం ఏది?"
+            },
+            "options": [
+              {
+                "en": "Water",
+                "te": "నీరు"
+              },
+              {
+                "en": "Sugar",
+                "te": "చక్కెర"
+              },
+              {
+                "en": "Chlorophyll",
+                "te": "పత్రహరితం"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "Chlorophyll is the green pigment inside chloroplasts that absorbs light.",
+              "te": "హరితరేణువుల్లో కాంతిని గ్రహించే ఆకుపచ్చ వర్ణద్రవ్యమే పత్రహరితం."
+            }
+          },
+          {
+            "question": {
+              "en": "Where does photosynthesis occur in a green leaf cell?",
+              "te": "ఆకులోని పచ్చని కణంలో కిరణజన్య సంయోగక్రియ ఎక్కడ జరుగుతుంది?"
+            },
+            "options": [
+              {
+                "en": "In chloroplasts",
+                "te": "హరితరేణువుల్లో"
+              },
+              {
+                "en": "In the nucleus",
+                "te": "కేంద్రకంలో"
+              },
+              {
+                "en": "In the cell wall",
+                "te": "కణకవచంలో"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "Chloroplasts contain the pigment and machinery needed for photosynthesis.",
+              "te": "కిరణజన్య సంయోగక్రియకు కావాల్సిన వర్ణద్రవ్యం, ఇతర నిర్మాణాలు హరితరేణువుల్లో ఉంటాయి."
+            }
+          },
+          {
+            "question": {
+              "en": "Which structures let carbon dioxide enter a leaf from the air?",
+              "te": "గాలిలోని కార్బన్ డయాక్సైడ్ ఆకులోకి ఏ భాగాల ద్వారా ప్రవేశిస్తుంది?"
+            },
+            "options": [
+              {
+                "en": "Roots",
+                "te": "వేర్లు"
+              },
+              {
+                "en": "Stomata",
+                "te": "పత్రరంధ్రాలు"
+              },
+              {
+                "en": "Seeds",
+                "te": "విత్తనాలు"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "Stomata are small openings in the leaf surface that allow gases to move through.",
+              "te": "ఆకు ఉపరితలంపై వాయువులు రాకపోకలు సాగించే సూక్ష్మ రంధ్రాలే పత్రరంధ్రాలు."
+            }
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "explanation": {
+          "en": "Light provides energy while carbon dioxide supplies carbon for building sugars. If stomata close to conserve water, less carbon dioxide can enter. Sugar production can slow even in bright light.",
+          "te": "కాంతి శక్తిని ఇస్తుంది. చక్కెరల తయారీకి కావాల్సిన కార్బన్‌ను కార్బన్ డయాక్సైడ్ అందిస్తుంది. నీటి నష్టాన్ని తగ్గించేందుకు పత్రరంధ్రాలు మూసుకుంటే కార్బన్ డయాక్సైడ్ తక్కువగా చేరుతుంది. అప్పుడు కాంతి ఎక్కువగా ఉన్నా చక్కెరల తయారీ మందగించవచ్చు."
+        },
+        "example": {
+          "en": "Two similar plants receive equal light. One has mostly closed stomata. Predict that it may make less sugar if carbon dioxide becomes scarce. Measure gas exchange to test your prediction.",
+          "te": "ఒకేలా ఉన్న రెండు మొక్కలకు సమానంగా కాంతి అందుతోంది. ఒక మొక్కలో చాలా పత్రరంధ్రాలు మూసుకున్నాయి. దానికి కార్బన్ డయాక్సైడ్ కొరత ఏర్పడితే చక్కెర తక్కువగా తయారవుతుందని ఊహించవచ్చు. ఈ ఊహను పరీక్షించడానికి వాయువుల మార్పిడిని కొలవాలి."
+        },
+        "hint": {
+          "en": "Separate the source of energy from the source of carbon. Which one changes when a pore closes?",
+          "te": "శక్తి ఎక్కడి నుంచి వస్తుంది? కార్బన్ ఎక్కడి నుంచి వస్తుంది? పత్రరంధ్రం మూసుకుంటే వీటిలో దేని సరఫరా మారుతుంది?"
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "What can closing stomata reduce directly?",
+              "te": "పత్రరంధ్రాలు మూసుకోవడం వల్ల నేరుగా ఏది తగ్గవచ్చు?"
+            },
+            "options": [
+              {
+                "en": "Light reaching the leaf",
+                "te": "ఆకుపై పడే కాంతి"
+              },
+              {
+                "en": "Carbon dioxide entering the leaf",
+                "te": "ఆకులోకి వచ్చే కార్బన్ డయాక్సైడ్"
+              },
+              {
+                "en": "Number of roots",
+                "te": "వేర్ల సంఖ్య"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "Closed pores restrict the movement of gases into the leaf.",
+              "te": "రంధ్రాలు మూసుకున్నప్పుడు ఆకులోకి వాయువులు రావడం తగ్గుతుంది."
+            }
+          },
+          {
+            "question": {
+              "en": "Which statement explains why brighter light alone may not increase sugar production?",
+              "te": "కాంతిని పెంచినా చక్కెరల తయారీ పెరగకపోవడానికి కారణం ఏది కావచ్చు?"
+            },
+            "options": [
+              {
+                "en": "Light turns into carbon",
+                "te": "కాంతి కార్బన్‌గా మారుతుంది"
+              },
+              {
+                "en": "Plants need only oxygen",
+                "te": "మొక్కలకు ఆక్సిజన్ మాత్రమే అవసరం"
+              },
+              {
+                "en": "Carbon dioxide may be scarce",
+                "te": "కార్బన్ డయాక్సైడ్ కొరత ఉండవచ్చు"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "Light supplies energy, but a shortage of carbon dioxide can limit how much sugar is built.",
+              "te": "కాంతి శక్తిని అందించినా కార్బన్ డయాక్సైడ్ కొరత చక్కెరల తయారీని పరిమితం చేయవచ్చు."
+            }
+          },
+          {
+            "question": {
+              "en": "To test the effect of light alone, what should be varied between matched plants?",
+              "te": "ఒకే రకమైన మొక్కల్లో కాంతి ప్రభావాన్ని మాత్రమే పరీక్షించాలంటే దేన్ని మార్చాలి?"
+            },
+            "options": [
+              {
+                "en": "Only light intensity",
+                "te": "కాంతి తీవ్రతను మాత్రమే"
+              },
+              {
+                "en": "Light and water together",
+                "te": "కాంతినీ నీటినీ కలిపి"
+              },
+              {
+                "en": "Only water supply",
+                "te": "నీటి సరఫరాను మాత్రమే"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "Vary light while keeping water, temperature and carbon dioxide comparable. This makes the comparison easier to interpret.",
+              "te": "నీరు, ఉష్ణోగ్రత, కార్బన్ డయాక్సైడ్ దాదాపు సమానంగా ఉంచి కాంతిని మార్చాలి. అప్పుడు ఫలితాలను పోల్చడం సులభం."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "matter",
+    "subject": {
+      "en": "Science",
+      "te": "సామాన్య శాస్త్రం"
+    },
+    "topic": {
+      "en": "States of matter",
+      "te": "పదార్థ స్థితులు"
+    },
+    "source": {
+      "title": "Chemistry 2e · 1.2 Phases and Classification of Matter",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter",
+      "license": "CC BY-NC-SA 4.0"
+    },
+    "objective": {
+      "en": "Classify a sample by how it fills a container and explain a change of state using water.",
+      "te": "పాత్రలో పదార్థం ఎలా ఉంటుందో చూసి దాని స్థితిని గుర్తించడం, నీటిని ఉదాహరణగా తీసుకొని స్థితి మార్పును వివరించడం."
+    },
+    "activity": {
+      "en": "Sketch an ice cube, liquid water and water vapour in three identical closed jars. Label shape and volume. Draw what happens when the ice melts.",
+      "te": "ఒకే పరిమాణం గల మూతపెట్టిన మూడు సీసాల్లో వరుసగా మంచు ముక్క, నీరు, నీటి ఆవిరి ఉన్నట్లు గీయండి. ఆకారం, ఘనపరిమాణం గురించి రాయండి. మంచు కరిగాక ఎలా ఉంటుందో గీయండి."
+    },
+    "keywords": {
+      "en": "solid liquid gas shape volume container pressure ice water vapour melting freezing condensation evaporation",
+      "te": "ఘన ద్రవ వాయు ఆకారం ఘనపరిమాణం పాత్ర పీడనం మంచు నీరు ఆవిరి కరగడం గడ్డకట్టడం సాంద్రీభవనం బాష్పీభవనం"
+    },
+    "levels": [
+      {
+        "level": 1,
+        "explanation": {
+          "en": "A solid usually keeps its shape. A liquid flows and takes the shape of the part of a container it occupies. A gas spreads to fill the available space.",
+          "te": "ఘన పదార్థం సాధారణంగా తన ఆకారాన్ని నిలుపుకుంటుంది. ద్రవం ప్రవహించి పాత్రలో తాను ఆక్రమించిన భాగం ఆకారాన్ని పొందుతుంది. వాయువు అందుబాటులో ఉన్న స్థలమంతా వ్యాపిస్తుంది."
+        },
+        "example": {
+          "en": "Put a pebble into a glass and it keeps its shape. Pour water in and it fits around the pebble. Air fills the space above the water.",
+          "te": "గ్లాసులో చిన్న రాయి వేస్తే దాని ఆకారం మారదు. నీరు పోస్తే అది రాయి చుట్టూ ఉన్న ఖాళీలో చేరుతుంది. నీటి పైనున్న ఖాళీని గాలి నింపుతుంది."
+        },
+        "hint": {
+          "en": "Ask whether the sample keeps its shape, flows along the bottom or spreads through the whole space.",
+          "te": "పదార్థం తన ఆకారాన్ని నిలుపుకుంటుందా, అడుగున ప్రవహిస్తుందా, లేక మొత్తం స్థలంలో వ్యాపిస్తుందా అని చూడండి."
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "Which is a solid at ordinary room temperature?",
+              "te": "సాధారణ గది ఉష్ణోగ్రత వద్ద ఏది ఘన పదార్థం?"
+            },
+            "options": [
+              {
+                "en": "A stone",
+                "te": "రాయి"
+              },
+              {
+                "en": "Liquid water",
+                "te": "నీరు"
+              },
+              {
+                "en": "Air",
+                "te": "గాలి"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "A stone keeps its own shape when moved from a bowl to a glass.",
+              "te": "గిన్నెలోని రాయిని గ్లాసులో వేసినా దాని ఆకారం మారదు."
+            }
+          },
+          {
+            "question": {
+              "en": "Which spreads throughout a mostly empty closed bottle?",
+              "te": "మూతపెట్టిన సీసాలో అందుబాటులో ఉన్న స్థలమంతా ఏది వ్యాపిస్తుంది?"
+            },
+            "options": [
+              {
+                "en": "A marble",
+                "te": "గోళీ"
+              },
+              {
+                "en": "A spoonful of oil",
+                "te": "ఒక చెంచా నూనె"
+              },
+              {
+                "en": "Air",
+                "te": "గాలి"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "Air is a mixture of gases. It spreads through the available space.",
+              "te": "గాలి వాయువుల మిశ్రమం. అది ఖాళీ స్థలమంతా వ్యాపిస్తుంది."
+            }
+          },
+          {
+            "question": {
+              "en": "Water is poured from a cup into a wide bowl without spilling. What changes?",
+              "te": "నీరు చిందకుండా కప్పులో నుంచి వెడల్పాటి గిన్నెలో పోస్తే ఏది మారుతుంది?"
+            },
+            "options": [
+              {
+                "en": "Its mass",
+                "te": "ద్రవ్యరాశి"
+              },
+              {
+                "en": "Its shape",
+                "te": "ఆకారం"
+              },
+              {
+                "en": "Its state",
+                "te": "స్థితి"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "The liquid changes shape to fit the bowl and remains liquid.",
+              "te": "గిన్నెకు అనుగుణంగా నీటి ఆకారం మారినా అది ద్రవంగానే ఉంటుంది."
+            }
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "explanation": {
+          "en": "Volume measures how much space a sample occupies. Under ordinary conditions a liquid keeps nearly the same volume when poured. A gas can be squeezed into a smaller space because its particles are far apart.",
+          "te": "పదార్థం ఆక్రమించే స్థలాన్ని ఘనపరిమాణం అంటారు. సాధారణ పరిస్థితుల్లో ద్రవాన్ని వేరే పాత్రలో పోసినా ఘనపరిమాణం దాదాపు మారదు. వాయు కణాల మధ్య ఖాళీ ఎక్కువ కాబట్టి వాయువును ఒత్తి తక్కువ స్థలంలో ఉంచవచ్చు."
+        },
+        "example": {
+          "en": "Imagine 100 mL of water poured into a wide dish. The water level drops, but the amount stays 100 mL. Air trapped in a pump can occupy a smaller volume when the handle is pressed.",
+          "te": "100 మి.లీ. నీటిని వెడల్పాటి పాత్రలో పోస్తే నీటి ఎత్తు తగ్గినా పరిమాణం 100 మి.లీ.గానే ఉంటుంది. పంపు పిడిని నొక్కినప్పుడు అందులో చిక్కుకున్న గాలి తక్కువ స్థలాన్ని ఆక్రమిస్తుంది."
+        },
+        "hint": {
+          "en": "Compare the space occupied. Height alone can be misleading.",
+          "te": "పదార్థం ఆక్రమించిన స్థలాన్ని పోల్చండి. కేవలం ఎత్తును బట్టి నిర్ణయిస్తే పొరపాటు జరగవచ్చు."
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "Which is easier to compress under ordinary conditions?",
+              "te": "సాధారణ పరిస్థితుల్లో దేని ఘనపరిమాణాన్ని ఒత్తిడి ద్వారా సులభంగా తగ్గించవచ్చు?"
+            },
+            "options": [
+              {
+                "en": "A steel block",
+                "te": "ఉక్కు దిమ్మ"
+              },
+              {
+                "en": "Air",
+                "te": "గాలి"
+              },
+              {
+                "en": "Water",
+                "te": "నీరు"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "Air particles have large gaps between them, so pressure can move them closer.",
+              "te": "గాలి కణాల మధ్య ఎక్కువ ఖాళీ ఉండటంతో ఒత్తిడికి అవి దగ్గరవుతాయి."
+            }
+          },
+          {
+            "question": {
+              "en": "You pour 75 mL of water into a taller cup without loss. What is the new volume?",
+              "te": "75 మి.లీ. నీటిని చిందకుండా పొడవైన కప్పులో పోస్తే ఘనపరిమాణం ఎంత?"
+            },
+            "options": [
+              {
+                "en": "75 mL",
+                "te": "75 మి.లీ."
+              },
+              {
+                "en": "150 mL",
+                "te": "150 మి.లీ."
+              },
+              {
+                "en": "37.5 mL",
+                "te": "37.5 మి.లీ."
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "Changing the container changes the water level but preserves the volume here.",
+              "te": "ఇక్కడ పాత్ర మారితే నీటి ఎత్తు మారుతుంది కానీ ఘనపరిమాణం అలాగే ఉంటుంది."
+            }
+          },
+          {
+            "question": {
+              "en": "Which two states usually keep nearly the same volume under small pressure changes?",
+              "te": "పీడనం కొద్దిగా మారినప్పుడు ఏ రెండు స్థితుల్లో ఘనపరిమాణం దాదాపు అలాగే ఉంటుంది?"
+            },
+            "options": [
+              {
+                "en": "Liquid and gas",
+                "te": "ద్రవ, వాయు స్థితులు"
+              },
+              {
+                "en": "Solid and gas",
+                "te": "ఘన, వాయు స్థితులు"
+              },
+              {
+                "en": "Solid and liquid",
+                "te": "ఘన, ద్రవ స్థితులు"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "Both solids and liquids are much harder to compress than gases.",
+              "te": "వాయువులతో పోలిస్తే ఘన, ద్రవ పదార్థాల ఘనపరిమాణాన్ని ఒత్తిడితో తగ్గించడం చాలా కష్టం."
+            }
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "explanation": {
+          "en": "Ice, liquid water and water vapour are the same substance in different states. Melting turns a solid into liquid. Evaporation turns liquid at the surface into gas. Condensation turns gas into liquid.",
+          "te": "మంచు, నీరు, నీటి ఆవిరి ఒకే పదార్థం యొక్క వేర్వేరు స్థితులు. కరిగినప్పుడు ఘనం ద్రవమవుతుంది. బాష్పీభవనంలో ఉపరితలం వద్ద ద్రవం వాయువవుతుంది. సాంద్రీభవనంలో వాయువు ద్రవమవుతుంది."
+        },
+        "example": {
+          "en": "On a humid day, water drops may appear outside a sealed cold bottle. Water vapour in the air cools near the bottle and forms liquid drops. The water inside can remain sealed.",
+          "te": "గాలిలో తేమ ఎక్కువగా ఉన్న రోజు మూత బిగించిన చల్లని సీసా బయట నీటి బిందువులు ఏర్పడవచ్చు. గాలిలోని నీటి ఆవిరి సీసా దగ్గర చల్లబడి నీటి బిందువులుగా మారుతుంది. లోపలి నీరు బయటకు రావాల్సిన అవసరం లేదు."
+        },
+        "hint": {
+          "en": "Name the starting state and the ending state. Then choose the process that connects them.",
+          "te": "మొదటి స్థితి, చివరి స్థితి గుర్తించి ఆ మార్పుకు పేరు చెప్పండి."
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "A wet cloth dries in the shade. Which process removes the liquid water?",
+              "te": "నీడలో తడి బట్ట ఆరేటప్పుడు నీరు ఏ ప్రక్రియ ద్వారా ఆవిరవుతుంది?"
+            },
+            "options": [
+              {
+                "en": "Melting",
+                "te": "కరగడం"
+              },
+              {
+                "en": "Freezing",
+                "te": "గడ్డకట్టడం"
+              },
+              {
+                "en": "Evaporation",
+                "te": "బాష్పీభవనం"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "Water at the cloth surface can enter the air as vapour without boiling.",
+              "te": "బట్ట ఉపరితలంపై ఉండే నీరు మరగకుండానే ఆవిరిగా గాలిలో కలవగలదు."
+            }
+          },
+          {
+            "question": {
+              "en": "Where do droplets on the outside of an intact, sealed cold bottle usually come from?",
+              "te": "బిగుతుగా మూతపెట్టిన, రంధ్రాలు లేని చల్లని సీసా బయట నీటి బిందువులు సాధారణంగా ఎక్కడి నుంచి వస్తాయి?"
+            },
+            "options": [
+              {
+                "en": "Water leaking through the bottle",
+                "te": "సీసా గుండా కారే నీరు"
+              },
+              {
+                "en": "Water vapour in the air",
+                "te": "గాలిలోని నీటి ఆవిరి"
+              },
+              {
+                "en": "The bottle turning into water",
+                "te": "సీసా నీరుగా మారడం"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "Water vapour cools and condenses on the cold surface.",
+              "te": "నీటి ఆవిరి చల్లని ఉపరితలంపై చల్లబడి సాంద్రీభవిస్తుంది."
+            }
+          },
+          {
+            "question": {
+              "en": "Ice melts in a closed jar. Which property of the sample stays the same?",
+              "te": "మూతపెట్టిన సీసాలో మంచు కరిగినప్పుడు ఏది మారదు?"
+            },
+            "options": [
+              {
+                "en": "Total mass",
+                "te": "మొత్తం ద్రవ్యరాశి"
+              },
+              {
+                "en": "Shape of the ice",
+                "te": "మంచు ఆకారం"
+              },
+              {
+                "en": "Physical state",
+                "te": "భౌతిక స్థితి"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "No matter enters or leaves the closed jar. The state changes and total mass stays the same.",
+              "te": "మూతపెట్టిన సీసాలోకి పదార్థం రాదు, బయటకు వెళ్లదు. స్థితి మారినా మొత్తం ద్రవ్యరాశి మారదు."
+            }
+          }
+        ],
+        "source": {
+          "title": "Chemistry 2e · 10.3 Phase Transitions",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions",
+          "license": "CC BY-NC-SA 4.0"
+        }
+      }
+    ]
+  },
+  {
+    "id": "food_chains",
+    "subject": {
+      "en": "Science",
+      "te": "సామాన్య శాస్త్రం"
+    },
+    "topic": {
+      "en": "Food chains",
+      "te": "ఆహార గొలుసులు"
+    },
+    "source": {
+      "title": "Concepts of Biology · 20.1 Energy Flow through Ecosystems",
+      "url": "https://openstax.org/books/concepts-biology/pages/20-1-energy-flow-through-ecosystems",
+      "license": "CC BY-NC-SA 4.0"
+    },
+    "objective": {
+      "en": "Draw a food chain with arrows showing energy transfer and explain how two chains can form a food web.",
+      "te": "శక్తి బదిలీని బాణాలతో చూపుతూ ఆహార గొలుసు గీసి, రెండు గొలుసులు కలిసి ఆహార జాలంగా ఎలా ఏర్పడతాయో వివరించడం."
+    },
+    "activity": {
+      "en": "Draw grass, a grasshopper, a frog and a bird that eats grasshoppers. Join food to eater with arrows. Trace two paths starting at the grass.",
+      "te": "గడ్డి, మిడత, కప్ప, మిడతలను తినే పక్షి బొమ్మలు గీయండి. ఆహారం నుంచి దాన్ని తినే జీవి వైపు బాణాలు గీయండి. గడ్డి నుంచి మొదలయ్యే రెండు మార్గాలను చూపండి."
+    },
+    "keywords": {
+      "en": "food chain food web energy arrow producer consumer decomposer prey predator plant grass ecosystem",
+      "te": "ఆహార గొలుసు ఆహార జాలం శక్తి బాణం ఉత్పత్తిదారు వినియోగదారు విచ్ఛిన్నకారి మొక్క గడ్డి పర్యావరణ వ్యవస్థ"
+    },
+    "levels": [
+      {
+        "level": 1,
+        "explanation": {
+          "en": "In a food chain, an arrow points from a food source to the organism that eats it. Follow the arrows to trace how energy moves. A green plant makes its own food and is called a producer.",
+          "te": "ఆహార గొలుసులో బాణం ఆహారం నుంచి దాన్ని తినే జీవి వైపు చూపుతుంది. బాణాల వెంట వెళ్తే శక్తి ఎలా బదిలీ అవుతుందో తెలుస్తుంది. పచ్చని మొక్క తన ఆహారాన్ని తానే తయారు చేసుకుంటుంది కాబట్టి దాన్ని ఉత్పత్తిదారు అంటారు."
+        },
+        "example": {
+          "en": "Grass → grasshopper → frog. The grasshopper gets energy by eating grass. The frog gets energy by eating the grasshopper.",
+          "te": "గడ్డి → మిడత → కప్ప. మిడత గడ్డిని తిని శక్తిని పొందుతుంది. కప్ప మిడతను తిని శక్తిని పొందుతుంది."
+        },
+        "hint": {
+          "en": "Read each arrow as “gives energy to”.",
+          "te": "ప్రతి బాణాన్ని “దీనికి శక్తిని ఇస్తుంది” అని చదవండి."
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "Which is the producer in grass → rabbit → fox?",
+              "te": "గడ్డి → కుందేలు → నక్క అనే గొలుసులో ఉత్పత్తిదారు ఎవరు?"
+            },
+            "options": [
+              {
+                "en": "Rabbit",
+                "te": "కుందేలు"
+              },
+              {
+                "en": "Fox",
+                "te": "నక్క"
+              },
+              {
+                "en": "Grass",
+                "te": "గడ్డి"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "Grass uses sunlight to make food. The animals get food by eating other organisms.",
+              "te": "గడ్డి సూర్యకాంతితో ఆహారం తయారు చేసుకుంటుంది. జంతువులు ఇతర జీవులను తిని ఆహారం పొందుతాయి."
+            }
+          },
+          {
+            "question": {
+              "en": "A caterpillar eats a leaf. Which arrow shows the energy flow?",
+              "te": "గొంగళిపురుగు ఆకును తింటుంది. శక్తి ప్రవాహాన్ని ఏ బాణం చూపుతుంది?"
+            },
+            "options": [
+              {
+                "en": "Caterpillar → leaf",
+                "te": "గొంగళిపురుగు → ఆకు"
+              },
+              {
+                "en": "Leaf → caterpillar",
+                "te": "ఆకు → గొంగళిపురుగు"
+              },
+              {
+                "en": "Leaf → Sun",
+                "te": "ఆకు → సూర్యుడు"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "Energy in the leaf passes to the caterpillar when it feeds.",
+              "te": "ఆకును తిన్నప్పుడు అందులోని శక్తి గొంగళిపురుగుకు చేరుతుంది."
+            }
+          },
+          {
+            "question": {
+              "en": "In algae → snail → fish, what does the fish eat directly?",
+              "te": "శైవలాలు → నత్త → చేప అనే గొలుసులో చేప నేరుగా దేన్ని తింటుంది?"
+            },
+            "options": [
+              {
+                "en": "Snail",
+                "te": "నత్త"
+              },
+              {
+                "en": "Algae",
+                "te": "శైవలాలు"
+              },
+              {
+                "en": "Sunlight",
+                "te": "సూర్యకాంతి"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "The arrow that ends at the fish starts at the snail.",
+              "te": "చేప వద్ద ముగిసే బాణం నత్త దగ్గర మొదలవుతుంది."
+            }
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "explanation": {
+          "en": "A primary consumer eats a producer. A secondary consumer eats a primary consumer. Decomposers such as many fungi break down remains from different parts of the chain and return nutrients to the environment.",
+          "te": "ఉత్పత్తిదారును తినే జీవి ప్రాథమిక వినియోగదారు. దాన్ని తినే జీవి ద్వితీయ వినియోగదారు. అనేక శిలీంధ్రాల వంటి విచ్ఛిన్నకారులు వివిధ స్థాయుల్లోని జీవుల అవశేషాలను కుళ్లబెట్టి పోషకాలను తిరిగి పరిసరాలకు అందిస్తాయి."
+        },
+        "example": {
+          "en": "In rice plant → grasshopper → frog, the grasshopper is the primary consumer and the frog is the secondary consumer. Fungi can break down dead rice leaves.",
+          "te": "వరి మొక్క → మిడత → కప్ప అనే గొలుసులో మిడత ప్రాథమిక వినియోగదారు, కప్ప ద్వితీయ వినియోగదారు. ఎండిపోయిన వరి ఆకులను శిలీంధ్రాలు కుళ్లబెట్టగలవు."
+        },
+        "hint": {
+          "en": "Start at the producer and count each feeding step. Ask what happens to the remains.",
+          "te": "ఉత్పత్తిదారు దగ్గర మొదలుపెట్టి, ఒక జీవిని మరొకటి తినే ప్రతి దశను లెక్కించండి. అవశేషాలు ఏమవుతాయో ఆలోచించండి."
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "In grass → deer → tiger, which is the primary consumer?",
+              "te": "గడ్డి → జింక → పులి అనే గొలుసులో ప్రాథమిక వినియోగదారు ఎవరు?"
+            },
+            "options": [
+              {
+                "en": "Deer",
+                "te": "జింక"
+              },
+              {
+                "en": "Tiger",
+                "te": "పులి"
+              },
+              {
+                "en": "Grass",
+                "te": "గడ్డి"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "The deer feeds directly on the grass, which is the producer.",
+              "te": "జింక ఉత్పత్తిదారు అయిన గడ్డిని నేరుగా తింటుంది."
+            }
+          },
+          {
+            "question": {
+              "en": "In leaves → caterpillar → bird, what role does the bird have?",
+              "te": "ఆకులు → గొంగళిపురుగు → పక్షి అనే గొలుసులో పక్షి పాత్ర ఏమిటి?"
+            },
+            "options": [
+              {
+                "en": "Producer",
+                "te": "ఉత్పత్తిదారు"
+              },
+              {
+                "en": "Primary consumer",
+                "te": "ప్రాథమిక వినియోగదారు"
+              },
+              {
+                "en": "Secondary consumer",
+                "te": "ద్వితీయ వినియోగదారు"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "The bird eats the caterpillar, which has eaten leaves. This places the bird two feeding steps from the producer.",
+              "te": "ఆకులను తిన్న గొంగళిపురుగును పక్షి తింటుంది. కాబట్టి పక్షి ఉత్పత్తిదారు నుంచి రెండు దశల దూరంలో ఉంది."
+            }
+          },
+          {
+            "question": {
+              "en": "A fungus breaks down fallen leaves. Which role is it playing?",
+              "te": "రాలిన ఆకులను కుళ్లబెట్టే శిలీంధ్రం ఏ పాత్ర పోషిస్తోంది?"
+            },
+            "options": [
+              {
+                "en": "Producer",
+                "te": "ఉత్పత్తిదారు"
+              },
+              {
+                "en": "Decomposer",
+                "te": "విచ్ఛిన్నకారి"
+              },
+              {
+                "en": "Predator",
+                "te": "వేటాడే జీవి"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "Breaking down dead material helps release nutrients back into the environment.",
+              "te": "నిర్జీవ పదార్థాలు కుళ్లినప్పుడు పోషకాలు తిరిగి పరిసరాల్లోకి చేరుతాయి."
+            }
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "explanation": {
+          "en": "A food web joins feeding paths. One consumer may have several food sources. Only some of the energy in one level reaches the next because organisms use energy for life processes and release heat. Some energy also passes to decomposers.",
+          "te": "ఆహార జాలంలో అనేక ఆహార మార్గాలు కలుస్తాయి. ఒక జీవికి పలు ఆహార వనరులు ఉండవచ్చు. జీవులు జీవక్రియలకు శక్తిని వాడుకుంటాయి. కొంత శక్తి వేడిగా విడుదలవుతుంది. మరికొంత విచ్ఛిన్నకారులకు చేరుతుంది. అందుకే ఒక స్థాయిలోని శక్తిలో కొంత భాగమే తర్వాతి స్థాయికి చేరుతుంది."
+        },
+        "example": {
+          "en": "A bird eats both grasshoppers and caterpillars. Fewer grasshoppers could reduce one food source. To predict the effect on the bird, check whether caterpillars are available too.",
+          "te": "ఒక పక్షి మిడతలనూ గొంగళిపురుగులనూ తింటుంది. మిడతలు తగ్గితే ఒక ఆహార వనరు తగ్గవచ్చు. పక్షిపై ప్రభావాన్ని అంచనా వేయాలంటే గొంగళిపురుగులు అందుబాటులో ఉన్నాయో కూడా చూడాలి."
+        },
+        "hint": {
+          "en": "Trace every arrow into the consumer. Avoid predicting a certain outcome from just one connection.",
+          "te": "వినియోగదారుని చేరే ప్రతి బాణాన్నీ గమనించండి. ఒక్క సంబంధాన్ని బట్టి ఫలితం ఖచ్చితంగా ఇలాగే ఉంటుందని తేల్చకండి."
+        },
+        "questions": [
+          {
+            "question": {
+              "en": "A frog eats flies and grasshoppers. If flies decline, what else should you check before predicting the effect?",
+              "te": "కప్ప ఈగలనూ మిడతలనూ తింటుంది. ఈగలు తగ్గితే కప్పపై ప్రభావాన్ని అంచనా వేసే ముందు ఇంకేం చూడాలి?"
+            },
+            "options": [
+              {
+                "en": "The colour of the map",
+                "te": "పటం రంగు"
+              },
+              {
+                "en": "How many grasshoppers are available",
+                "te": "మిడతలు ఎన్ని అందుబాటులో ఉన్నాయో"
+              },
+              {
+                "en": "The name of the pond",
+                "te": "చెరువు పేరు"
+              }
+            ],
+            "answer": 1,
+            "feedback": {
+              "en": "Grasshoppers offer another food source. Their availability may change the outcome.",
+              "te": "మిడతలు మరో ఆహార వనరు. అవి ఎంతగా అందుబాటులో ఉన్నాయనే దానిపై ఫలితం మారవచ్చు."
+            }
+          },
+          {
+            "question": {
+              "en": "Why does a higher feeding level usually receive less energy?",
+              "te": "ఆహార గొలుసులో పై స్థాయికి సాధారణంగా తక్కువ శక్తి ఎందుకు చేరుతుంది?"
+            },
+            "options": [
+              {
+                "en": "Some energy leaves as heat or goes to decomposers",
+                "te": "కొంత శక్తి వేడిగా విడుదలవుతుంది లేదా విచ్ఛిన్నకారులకు చేరుతుంది"
+              },
+              {
+                "en": "Energy is created at every step",
+                "te": "ప్రతి దశలో శక్తి కొత్తగా పుడుతుంది"
+              },
+              {
+                "en": "All energy moves to the next level",
+                "te": "మొత్తం శక్తి తర్వాతి స్థాయికి చేరుతుంది"
+              }
+            ],
+            "answer": 0,
+            "feedback": {
+              "en": "Organisms use energy to live. Only a fraction remains available to their consumers.",
+              "te": "జీవులు జీవించడానికి శక్తిని వాడుతాయి. వాటిని తినే జీవులకు కొంత శక్తి మాత్రమే అందుతుంది."
+            }
+          },
+          {
+            "question": {
+              "en": "What does a food web show more clearly than one food chain?",
+              "te": "ఒక్క ఆహార గొలుసు కంటే ఆహార జాలం దేన్ని స్పష్టంగా చూపుతుంది?"
+            },
+            "options": [
+              {
+                "en": "The exact mass of each animal",
+                "te": "ప్రతి జంతువు కచ్చితమైన ద్రవ్యరాశి"
+              },
+              {
+                "en": "The age of each plant",
+                "te": "ప్రతి మొక్క వయస్సు"
+              },
+              {
+                "en": "Several connected feeding paths",
+                "te": "ఒకదానితో మరొకటి కలిసిన అనేక ఆహార మార్గాలు"
+              }
+            ],
+            "answer": 2,
+            "feedback": {
+              "en": "A web can show several prey species for one hunter and several hunters for one prey species.",
+              "te": "ఒక జీవి అనేక రకాల జీవులను తినవచ్చు. ఒకే రకమైన జీవిని వేర్వేరు జీవులు తినవచ్చు. ఈ సంబంధాలను ఆహార జాలం చూపుతుంది."
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
